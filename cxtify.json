@@ -1,19 +1,19 @@
 {
-    "version": "0.11.2",
+    "version": "0.11.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cxtify/cxtify/releases/download/v0.11.2/cxtify_windows_amd64.zip",
+            "url": "https://github.com/cxtify/cxtify/releases/download/v0.11.3/cxtify_windows_amd64.zip",
             "bin": [
                 "cxtify.exe"
             ],
-            "hash": "05dfb518dda3862efd21ef4cdba9c15052da241b43e642b644c569ed0ec45bc4"
+            "hash": "3d0438a153a22a1421e13fe684abcdef66efe99f0e96a226dec47191011a5431"
         },
         "arm64": {
-            "url": "https://github.com/cxtify/cxtify/releases/download/v0.11.2/cxtify_windows_arm64.zip",
+            "url": "https://github.com/cxtify/cxtify/releases/download/v0.11.3/cxtify_windows_arm64.zip",
             "bin": [
                 "cxtify.exe"
             ],
-            "hash": "26dc5cd5b19e3123871c3b89579412f6eb8356c182a181461460df96def01c7b"
+            "hash": "461b0b9c0f8a99194015766af012524810f147efb30812afea196631df30de89"
         }
     },
     "homepage": "https://github.com/cxtify/cxtify",
